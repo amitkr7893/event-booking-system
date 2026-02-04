@@ -1,0 +1,48 @@
+.navbar {
+  background: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 900;
+  text-decoration: none;
+  color: #474747;
+}
+
+.nav-right a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #474747;
+}
+
+.nav-right .register-btn {
+  background: #0ea5e9;
+  color: rgb(255, 255, 255);
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+.nav-right{
+  display: flex;
+}
+.nav-right button {
+  margin-left: 15px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.nav-right .admin-btn{
+  background: #10b981;
+}
+
+.user-email {
+  font-size: 14px;
+  color: #6b7280;
+}
